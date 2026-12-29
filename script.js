@@ -1,8 +1,7 @@
 //your code here!
 
-//your code here!
-
 const infiList = document.getElementById("infi-list");
+let itemCount = 0;
 
 // Function to create and append items
 function createItems(start, end) {
@@ -17,8 +16,9 @@ function createItems(start, end) {
     itemCount = end;
 }
 // Initial load of items
-let itemCount = 10;
-createItems(1, itemCount);
+
+// Initially load 10 items
+createItems(1, 10);
 
 // Function to handle infinite scroll
 function handleScroll() {
